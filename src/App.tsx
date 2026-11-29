@@ -5,8 +5,10 @@ import Layout from "./Layout";
 import Home from "./Home";
 import About from "./About";
 import Projects from "./Projects";
+import "./App.css"
 
 export default function App() {
+
   return (
     <BrowserRouter>
       <Layout>
