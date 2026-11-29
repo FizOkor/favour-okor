@@ -70,7 +70,7 @@ export default function ProjectsPage() {
                             href={project.git_link}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="text-white/60 hover:text-white transition-colors"
+                            className="text-white/70 hover:text-white transition-colors"
                           >
                             <Github className="h-5 w-5" />
                           </a>
@@ -78,13 +78,13 @@ export default function ProjectsPage() {
                             href={project.link}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="text-white/60 hover:text-white transition-colors"
+                            className="text-white/70 hover:text-white transition-colors"
                           >
                             <ExternalLink className="h-5 w-5" />
                           </a>
                         </div>
                       </div>
-                      <p className="text-white/60 text-md leading-relaxed mb-4">
+                      <p className="text-white/70 text-md leading-relaxed mb-4">
                         {project.description}
                       </p>
                       <div className="flex flex-wrap gap-2">

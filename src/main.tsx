@@ -7,6 +7,7 @@ import App from './App.tsx'
 // Supports weights 300-800
 import '@fontsource-variable/host-grotesk/wght.css';
 import '@fontsource-variable/roboto-mono/wght.css';
+import '@fontsource-variable/outfit/wght.css';
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

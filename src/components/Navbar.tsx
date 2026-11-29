@@ -27,32 +27,32 @@ export default function Navbar() {
           <div className="px-4 py-2.5 flex items-center justify-between">
             <Link
               to="/"
-              className="text-sm font-bold hover:opacity-70 transition-opacity"
+              className="text-sm font-bold transition-opacity"
             >
               
             </Link>
 
-            <nav className="font-grotesk absolute left-1/2 -translate-x-1/2 flex gap-6">
+            <nav className="absolute left-1/2 -translate-x-1/2 flex gap-2">
               <Link
                 to="/"
-                className={`text-base hover:opacity-70 transition-opacity ${
-                  pathname === "/" ? "text-white" : "text-white/60"
+                className={`text-base hover:bg-[#222225] px-4 py-1 rounded-full transition-all ${
+                  pathname === "/" ? "text-white bg-[#222225]" : "text-white/60"
                 }`}
               >
                 Home
               </Link>
               <Link
                 to="/projects"
-                className={`text-base hover:opacity-70 transition-opacity ${
-                  pathname === "/projects" ? "text-white" : "text-white/60"
+                className={`text-base hover:bg-[#222225] hover:text-white/90 px-4 py-1 rounded-full transition-all ${
+                  pathname === "/projects" ? "text-white bg-[#222225]" : "text-white/60"
                 }`}
               >
                 Projects
               </Link>
               <Link
                 to="/about"
-                className={`text-base hover:opacity-70 transition-opacity ${
-                  pathname === "/about" ? "text-white" : "text-white/60"
+                className={`text-base hover:bg-[#222225] hover:text-white/90 px-4 py-1 rounded-full transition-all ${
+                  pathname === "/about" ? "text-white bg-[#222225]" : "text-white/60"
                 }`}
               >
                 About

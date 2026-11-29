@@ -22,7 +22,7 @@ const experience = [
   {
     period: "Aug 2022 - Dec 2022",
     title: "Instructor – Python & Data Science",
-    company: "C.I.T.E",
+    company: "Center for Information and Telecommunications Engineering (C.I.T.E)",
     color: "text-green-400",
     points: [
       "Taught Python and data science concepts (Pandas, NumPy, Matplotlib, Scikit-learn).",
@@ -33,7 +33,7 @@ const experience = [
   {
     period: "Jun 2021 - Dec 2021",
     title: "Data Science Intern",
-    company: "C.I.T.E",
+    company: "Center for Information and Telecommunications Engineering (C.I.T.E)",
     color: "text-yellow-400",
     points: [
       "Applied Python for scripting, automation, and data handling.",
@@ -67,9 +67,9 @@ export default function Home() {
             </div>
 
             <Reveal>
-              <p className="text-white/70 text-wrap text-xl font-light leading-relaxed max-w-3xl mb-8">
+              <p className="text-white/90 text-wrap text-xl font-light leading-relaxed max-w-3xl mb-8">
                 I’m a software engineer focused on building thoughtful, user-first
-                web experience. Lately, I’ve been working on{" "}
+                web experiences. Lately, I’ve been working on{" "}
                 <a href="https://d-arena.onrender.com/" className="underline">
                   D_Arena
                 </a>{" "}
@@ -111,7 +111,7 @@ export default function Home() {
                     <h3 className="text-white font-semibold text-xl mb-2 group-hover:text-blue-400 transition-colors">
                       D_Arena
                     </h3>
-                    <p className="text-white/60 text-sm leading-relaxed">
+                    <p className="text-white/80 text-base leading-relaxed">
                       Web3 gaming platform where players stake assets to compete
                       in real-time games. Built with React, Node.js, Express, and
                       Socket.IO; integrated blockchain features for asset
@@ -137,7 +137,7 @@ export default function Home() {
                     <h3 className="text-white font-semibold text-xl mb-2 group-hover:text-blue-400 transition-colors">
                       Echo Gear
                     </h3>
-                    <p className="text-white/60 text-sm leading-relaxed">
+                    <p className="text-white/80 text-base leading-relaxed">
                       An e-commerce website focused on selling high-quality
                       headphones, offering a wide range of options for all kinds
                       of listeners.
@@ -155,19 +155,21 @@ export default function Home() {
           </Reveal>
 
           {/* === Experience Section === */}
-          <Reveal>
-            <section id="experience" className="py-16">
+          <section id="experience" className="py-16">
+            <Reveal>
               <h2 className="text-2xl font-bold mb-16 text-center">Experience</h2>
-              <div className="relative">
-                <div className="space-y-16">
-                  {experience.map((exp) => (
+            </Reveal>
+            <div className="relative">
+              <div className="space-y-8">
+                {experience.map((exp) => (
+                  <Reveal>
                     <div
                       key={exp.title}
-                      className="flex flex-col md:flex-row md:items-start gap-4 md:gap-8 hover:-translate-y-2 duration-300 ease-in"
+                      className="flex flex-col md:flex-row md:items-start gap-4 md:gap-8"
                     >
                       {/* Period column */}
                       <div className="md:w-[140px] md:text-right text-left pt-1 flex-shrink-0">
-                        <span className="text-white/50 text-sm whitespace-nowrap">
+                        <span className="text-white/50 text-base whitespace-nowrap">
                           {exp.period}
                         </span>
                       </div>
@@ -176,14 +178,14 @@ export default function Home() {
                         <h3 className="text-white font-semibold text-lg mb-1">
                           {exp.title}
                         </h3>
-                        <p className={`${exp.color} text-sm mb-4`}>
+                        <p className="text-blue-400 text-base mb-4">
                           {exp.company}
                         </p>
                         <div className="space-y-3 mb-6">
                           {exp.points.map((text) => (
                             <div key={text} className="flex gap-2">
                               <ChevronRight className="h-5 w-5 text-white/40 flex-shrink-0 mt-0.5" />
-                              <p className="text-white/70 text-sm leading-relaxed">
+                              <p className="text-white/90 text-base leading-relaxed">
                                 {text}
                               </p>
                             </div>
@@ -201,35 +203,36 @@ export default function Home() {
                         </div>
                       </div>
                     </div>
-                  ))}
-                </div>
+                  </Reveal>
+                ))}
+              </div>
+            </div>
+          </section>
+
+          {/* === Contact Section === */}
+          <Reveal>
+            <section className="py-16 mb-20">
+              <h2 className="text-2xl font-bold mb-8">Connect</h2>
+              <div className="space-y-4">
+                <p className="text-white/70">
+                  Email me at{" "}
+                  <a
+                    href="mailto:okorfavour2000@gmail.com"
+                    className="text-white underline hover:text-blue-400 transition-colors"
+                  >
+                    okorfavour2000@gmail.com
+                  </a>
+                </p>
+                <a
+                  href="https://drive.google.com/file/d/19VxqxYWoACH_c4vVB2l4EU4JihSqF3R4/view"
+                  className="inline-block text-white underline hover:text-blue-400 transition-colors"
+                  target="_blank"
+                >
+                  View Resume
+                </a>
               </div>
             </section>
           </Reveal>
-
-          {/* === Contact Section === */}
-          <section className="py-16 mb-20">
-            <h2 className="text-2xl font-bold mb-8">Connect</h2>
-
-            <div className="space-y-4">
-              <p className="text-white/70">
-                Email me at{" "}
-                <a
-                  href="mailto:okorfavour2000@gmail.com"
-                  className="text-white underline hover:text-blue-400 transition-colors"
-                >
-                  okorfavour2000@gmail.com
-                </a>
-              </p>
-
-              <a
-                href="https://drive.google.com/file/d/11KnKC0eGMCE8vM2FqICcFTiGnPZ1f-8X/view?usp=sharing"
-                className="inline-block text-white underline hover:text-blue-400 transition-colors"
-              >
-                View Resume
-              </a>
-            </div>
-          </section>
         </main>
       </div>
     </div>
