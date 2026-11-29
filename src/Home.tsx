@@ -6,7 +6,7 @@ import fiz_avatar from "./assets/fiz-avatar.jpg";
 import d_arena_img from "./assets/d-arena-site.png";
 import echogear_img from "./assets/echogear-site.png";
 
-const experiences = [
+const experience = [
   {
     period: "Jan 2022 - Present",
     title: "Web Developer (Freelance/Contract)",
@@ -69,7 +69,7 @@ export default function Home() {
             <Reveal>
               <p className="text-white/70 text-wrap text-xl font-light leading-relaxed max-w-3xl mb-8">
                 I’m a software engineer focused on building thoughtful, user-first
-                web experiences. Lately, I’ve been working on{" "}
+                web experience. Lately, I’ve been working on{" "}
                 <a href="https://d-arena.onrender.com/" className="underline">
                   D_Arena
                 </a>{" "}
@@ -160,7 +160,7 @@ export default function Home() {
               <h2 className="text-2xl font-bold mb-16 text-center">Experience</h2>
               <div className="relative">
                 <div className="space-y-16">
-                  {experiences.map((exp) => (
+                  {experience.map((exp) => (
                     <div
                       key={exp.title}
                       className="flex flex-col md:flex-row md:items-start gap-4 md:gap-8 hover:-translate-y-2 duration-300 ease-in"
