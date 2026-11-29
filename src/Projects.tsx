@@ -1,4 +1,5 @@
 import { ExternalLink, Github } from "lucide-react";
+import { Reveal } from "./components/Reveal";
 
 export default function ProjectsPage() {
   const projects = [
@@ -52,54 +53,54 @@ export default function ProjectsPage() {
 
           <div className="space-y-6">
             {projects.map((project, index) => (
-              <div
-                key={index}
-                className="border border-white/10 rounded-lg p-6 hover:border-white/20 group hover:-translate-y-2 duration-300 ease-in"
-              >
-                <div className="flex gap-6">
-                  
-                  <div className="flex-1">
-                    <div className="flex items-start justify-between mb-3">
-                      <h2 className="text-xl font-semibold text-white group-hover:text-blue-400 transition-colors">
-                        {project.title}
-                      </h2>
-                      <div className="flex gap-4">
-                        <a
-                          href={project.git_link}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="text-white/60 hover:text-white transition-colors"
-                        >
-                          <Github className="h-5 w-5" />
-                        </a>
-                        <a
-                          href={project.link}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="text-white/60 hover:text-white transition-colors"
-                        >
-                          <ExternalLink className="h-5 w-5" />
-                        </a>
+              <Reveal>
+                <div
+                  key={index}
+                  className="border border-white/10 rounded-lg p-6 hover:border-white/20 group hover:-translate-y-2 duration-300 ease-in"
+                >
+                  <div className="flex gap-6">
+                
+                    <div className="flex-1">
+                      <div className="flex items-start justify-between mb-3">
+                        <h2 className="text-xl font-semibold text-white group-hover:text-blue-400 transition-colors">
+                          {project.title}
+                        </h2>
+                        <div className="flex gap-4">
+                          <a
+                            href={project.git_link}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-white/60 hover:text-white transition-colors"
+                          >
+                            <Github className="h-5 w-5" />
+                          </a>
+                          <a
+                            href={project.link}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-white/60 hover:text-white transition-colors"
+                          >
+                            <ExternalLink className="h-5 w-5" />
+                          </a>
+                        </div>
                       </div>
-                    </div>
-
-                    <p className="text-white/60 text-md leading-relaxed mb-4">
-                      {project.description}
-                    </p>
-
-                    <div className="flex flex-wrap gap-2">
-                      {project.tech.map((tech, techIndex) => (
-                        <span
-                          key={techIndex}
-                          className="px-3 py-1 text-xs font-medium bg-white/5 text-white/70 rounded-md border border-white/10"
-                        >
-                          {tech}
-                        </span>
-                      ))}
+                      <p className="text-white/60 text-md leading-relaxed mb-4">
+                        {project.description}
+                      </p>
+                      <div className="flex flex-wrap gap-2">
+                        {project.tech.map((tech, techIndex) => (
+                          <span
+                            key={techIndex}
+                            className="px-3 py-1 text-xs font-medium bg-white/5 text-white/70 rounded-md border border-white/10"
+                          >
+                            {tech}
+                          </span>
+                        ))}
+                      </div>
                     </div>
                   </div>
                 </div>
-              </div>
+              </Reveal>
             ))}
           </div>
         </main>
